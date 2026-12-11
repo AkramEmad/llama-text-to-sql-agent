@@ -1,0 +1,5 @@
+SmartHome Knowledge Base
+1) Device onboarding requires secure token exchange.
+2) Firmware updates should be staged by device segment.
+3) Energy optimization runs every 15 minutes.
+4) Critical alerts must escalate to on-call within 5 minutes.
